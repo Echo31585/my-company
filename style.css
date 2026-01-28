@@ -1,0 +1,134 @@
+/* ===== 基础重置 ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Microsoft YaHei", sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* ===== 导航栏 ===== */
+nav {
+    background-color: #2c3e50;
+    padding: 15px 30px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 30px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #3498db;
+}
+
+/* ===== 主标题区域 ===== */
+header {
+    background: linear-gradient(135deg, #3498db, #2c3e50);
+    color: white;
+    text-align: center;
+    padding: 150px 20px 100px;
+}
+
+header h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+header p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+header button {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+header button:hover {
+    background-color: #c0392b;
+}
+
+/* ===== 通用区块样式 ===== */
+section {
+    padding: 80px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #2c3e50;
+}
+
+/* ===== 关于我们 ===== */
+#about p {
+    text-align: center;
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* ===== 服务项目 ===== */
+#services {
+    background-color: #f9f9f9;
+    max-width: 100%;
+}
+
+#services > div {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+#services > div > div {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    width: 280px;
+    text-align: center;
+}
+
+#services h3 {
+    color: #3498db;
+    margin-bottom: 15px;
+}
+
+/* ===== 联系我们 ===== */
+#contact {
+    text-align: center;
+}
+
+#contact p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* ===== 页脚 ===== */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
